@@ -4,4 +4,6 @@ client/build/
 server/uploads/*
 !server/uploads/.gitkeep
 *.env.local
+.env
+**/.env
 .DS_Store
